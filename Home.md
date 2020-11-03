@@ -1,7 +1,9 @@
-Welcome to the Replacing-HF_LPT120A-in-a-millheat-heater wiki!
+# Replacing HF-LPT120A in a millheat heater generation 2
+Replacing HF_LPT120A in a millheat heater generation 2 using a Wemos D1 mini and ESPhome
 
-# Replacing HF-LPT120A in a millheat heater
-Replacing HF_LPT120A in a millheat heater using a Wemos D1 mini and ESPhome
+To check the generation of the heater:
+Serial should start with SKAH/SKAI/SKAJ for generation 2.
+SKAG is a generation 1 and this wont work. 
 
 Check this post for connecting the Wemos D1 mini https://community.home-assistant.io/t/guide-millheat-hardware-modification-making-it-open-source/129800/34?u=jdolven
 

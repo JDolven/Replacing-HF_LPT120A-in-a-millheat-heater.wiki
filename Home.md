@@ -5,5 +5,7 @@ Replacing HF_LPT120A in a millheat heater using a Wemos D1 mini and ESPhome
 
 Check this post for connecting the Wemos D1 mini https://community.home-assistant.io/t/guide-millheat-hardware-modification-making-it-open-source/129800/34?u=jdolven
 
-![1](images/49e04de1a2714c724e1e8f7985998697575b1cde_2_327x499.jpeg)
-![2](images/77c588ed08144713a23d100717f7f262bf076259.jpeg)
+
+![Wemos D1 mini](https://github.com/JDolven/Replacing-HF_LPT120A-in-a-millheat-heater/blob/master/images/49e04de1a2714c724e1e8f7985998697575b1cde_2_327x499.jpeg)
+
+![Heater PCB](https://github.com/JDolven/Replacing-HF_LPT120A-in-a-millheat-heater/blob/master/images/77c588ed08144713a23d100717f7f262bf076259.jpeg)

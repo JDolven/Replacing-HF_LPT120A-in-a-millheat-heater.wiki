@@ -7,8 +7,8 @@ Check this post for connecting the Wemos D1 mini https://community.home-assistan
 
 | Wemos D1 mini | Heater PCB| 
 |---------------|-----------|
-| GPIO 1        | WTX       |
-| GPIO 3        | WRX       |
+| GPIO 1 (TX)   | WTX       |
+| GPIO 3 (RX)   | WRX       |
 | GND           | GND       |
 | 3.3V          | +3.3V     |
 
